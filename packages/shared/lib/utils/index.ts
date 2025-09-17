@@ -1,4 +1,10 @@
 export * from './helpers.js';
 export * from './colorful-logger.js';
 export * from './init-app-with-shadow.js';
+export * from './human-behavior.js';
+export * from './smart-xpath.js';
+export * from './data-validator.js';
+export * from './rate-limiter.js';
+export * from './retry-manager.js';
+export * from './checkpoint-manager.js';
 export type * from './types.js';
